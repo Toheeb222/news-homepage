@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules (if you use npm later)
+node_modules/
+
+# Logs
+*.log
+
+# Cache and temp files
+.cache/
+dist/
