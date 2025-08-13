@@ -1,0 +1,296 @@
+/* Global Box Model Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  background-color: hsl(233, 8%, 79%);
+}
+
+/* Main Container Centering */
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container-left{
+  /* display: flex;
+  flex-direction: column;
+  gap: 30px; */
+  /* width: 100%; */
+  border: 1px solid black;
+  background-color: aqua;
+}
+
+.container-right{
+  /* display: grid; */
+  /* display: flex;
+  flex-direction: column; */
+  /* gap: 30px;
+  background-color: black;
+  padding-left:  30px;
+  padding-right: 30px; */
+  /* width: 100%; */
+  display: grid;
+  gap: 10px;
+  background-color: black;
+  padding-left:  30px;
+  padding-right: 30px  
+}
+
+
+
+
+/* News Main Box */
+.news-main {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  background-color: hsl(36, 100%, 99%);
+  width: 80%;
+  border: 1px solid black;
+  border-radius: 8px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Navigation */
+.navGroup {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid black;
+  padding: 0;
+  width: 100%;
+}
+
+
+
+.nav-head {
+  font-size: 32px;
+  font-weight: bold;
+  color: black;
+}
+
+
+
+.nav-list ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  border: 1px solid black;
+}
+
+.nav-list li a {
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  color: hsl(233, 8%, 79%);
+}
+
+.nav-list li a:hover {
+  color: hsl(5, 85%, 63%);
+}
+
+/* Main News Content */
+.mainContainerNews {
+  display: flex;
+  gap: 30px;
+  border: 1px solid black;
+}
+
+.mainContainerNews > .container-left,
+.mainContainerNews > .container-right {
+  flex: 1; /* Balance left and right columns */
+}
+
+/* Left Column */
+.container-left {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  border: 1px solid black;
+  background-color: aqua;
+}
+
+.image-game {
+  width: 100%;
+}
+
+/* Text Under Image */
+.container-under {
+  display: flex;
+  gap: 80px;
+  border: 1px solid black;
+  height: 100%;
+}
+
+.bright-future {
+  font-weight: 900;
+  width: 100%;
+  border: 1px solid black;
+}
+
+.twosmall-section-contaniner {
+  display: grid;
+  gap: 20px;
+  width: 100%;
+  border: 1px solid black;
+}
+
+.light-paragraph {
+  font-size: small;
+  font-weight: lighter;
+  color: hsl(233, 8%, 79%);
+  border: 1px solid black;
+}
+
+/* Read More Button */
+.read-more {
+  background-color: hsl(5, 85%, 63%);
+  font-weight: 700;
+  font-size: 16px;
+  text-align: center;
+  border: 1px solid black;
+  width: 50%;
+  cursor: pointer;
+  margin-top: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 10px;
+}
+
+.read-more:hover {
+  background-color: black;
+  color: white;
+  cursor: pointer;
+}
+
+/* Right Column */
+.orange-header {
+  color: hsl(35, 77%, 62%);
+}
+
+.group-headline {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid black;
+  border-bottom: 1px solid hsl(233, 8%, 79%);
+  padding-bottom: 5px;
+}
+
+.white-paragraph {
+  font-size: 16px;
+  font-weight: 900;
+  color: white;
+  border: 1px solid black;
+}
+
+/* Footer Section */
+/* .footerContainerNews {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  border: 1px solid black;
+  height: auto;
+}
+
+.small-card {
+  display: flex;
+  gap: 20px;
+  background-color: yellow;
+  border: 1px solid black;
+  flex: 1;
+  min-width: 250px;
+  max-width: 350px;
+  align-items: stretch;
+}
+
+.small-image {
+  width: 100px;
+  height: auto;
+  object-fit: cover;
+} */
+
+/* Text next to small image */
+/* .small-combined-paragraph {
+  display: grid;
+  gap: 10px;
+  border: 1px solid black;
+} */
+
+
+.footerContainerNews {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  border: 1px solid black;
+  padding: 10px 0;
+}
+
+/* Each small card */
+.small-card {
+  display: flex;
+  gap: 15px;
+  background-color: yellow;
+  border: 1px solid black;
+  flex: 1;
+  min-width: 250px;
+  max-width: 350px;
+  align-items: stretch; /* This makes both children match height */
+  padding: 10px;
+  
+}
+
+/* Image size */
+.small-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* Paragraph next to image */
+/* Make this stretch and align content vertically */
+.small-combined-paragraph {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100px;       /* same as image */
+  flex: 1;             /* take remaining horizontal space */
+  overflow: hidden;    /* prevent overflow */
+  word-wrap: break-word; /* break long words */
+}
+
+.small-combined-paragraph .light-paragraph{
+  font-size: small;
+  font-weight: lighter;
+  color: hsl(233, 8%, 79%);
+  margin: 0;
+  overflow-wrap: break-word;  /* wrap long words */
+  word-break: break-word;
+  max-width: 100%;        /* prevent going outside parent */
+  overflow: hidden;      
+  text-overflow: ellipsis; /* add ... if text overflows */
+  white-space: normal;    /* allow wrapping */
+}
+
+
+.red-number {
+  color: hsl(5, 85%, 63%);
+  font-weight: 500;
+}
+
+.black-paragraph {
+  cursor: pointer;
+  font-weight: 900;
+}
+
+.black-paragraph:hover {
+  color: hsl(5, 85%, 63%);
+}

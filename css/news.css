@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Inter", sans-serif;
+    padding: 0;
+    margin: 0;
+    background-color: white
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    justify-content: center;
+    
+    
+    
+    /* padding: 20px; */
+     /* add some inner spacing */
+}
+
+
+.news-main {
+    display: flex;
+    gap: 30px;
+    margin: 70px auto;
+    
+    align-items: center;
+    flex-direction: column;
+    background-color: hsl(36, 100%, 99%);
+    width: 75%;
+    padding: 0 auto;
+
+    
+
+    border-radius: 8px;
+    box-shadow: 0 5px 10px 0 rgb(0,0,0,0.3);
+}
+
+.navGroup {
+    display: flex;
+
+    justify-content: space-between; 
+    align-items: center;
+   
+     
+    padding: 0;
+    
+    width: 100%;
+  }
+  
+ 
+    .nav-head {
+        font-size: 44px;
+        font-weight: 900;
+        color: black;
+        
+ }
+
+ .nav-list ul {
+    display: flex;
+    gap: 30px;          
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+   
+  }
+
+  .nav-list li a {
+    text-decoration: none;
+    
+    font-weight: 500;
+    transition: color 0.3s ease;
+    color: hsl(233, 8%, 79%);
+  }
+
+  .nav-list li a:hover {
+    color: hsl(5, 85%, 63%);
+  }
+
+  .mainContainerNews{
+display: flex;
+flex-direction: row;
+
+
+gap: 30px;
+
+
+
+width: 100%;
+
+  }
+.container-left{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    
+   
+   
+}
+
+.container-right{
+
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: black;
+    padding-left:  30px;
+    padding-right: 30px;
+    width: 100%;
+ 
+    
+    
+    
+}
+
+.container-right .white-paragraph:hover{
+    color:hsl(35, 77%, 62%); 
+    cursor: pointer;
+
+}
+
+
+.image-game{
+    width: 100%;
+   
+}
+
+.container-under{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+ 
+    width: 100%;
+   
+    
+}
+
+.bright-future{
+    font-size: 44px;
+    font-weight: 900;
+    width: 100%;   
+
+}
+
+
+.twosmall-section-contaniner{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+    
+
+} 
+
+.light-paragraph{
+    font-size: 14px;
+    font-weight: 200;
+    color: hsl(233, 8%, 79%);
+   
+    
+}
+
+.twosmall-section-contaniner .light-paragraph{
+    font-size: 16;
+    font-weight: lighter;
+    color: hsl(233, 8%, 79%);
+    
+}
+
+.read-more{
+    background-color:hsl(5, 85%, 63%) ;
+   
+
+ 
+    font-weight: 700;
+    font-size: 16px;
+    
+    text-align: center;
+    
+    
+    padding: 10px 15px;
+    width: 50%;
+
+    
+    cursor: pointer;
+   
+    
+}
+
+.read-more:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+
+.orange-header{
+    color: hsl(35, 77%, 62%);
+}
+
+.group-headline{
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid hsl(233, 8%, 79%)  ;
+    padding-bottom: 5px;
+   
+}
+
+.white-paragraph{
+    font-size: 16px;
+    font-weight: 900;
+    color:white;
+   
+}
+
+.footerContainerNews{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    
+   
+   
+    gap: 30px;
+    width: 100%;
+
+}
+   
+
+
+.small-card{
+    display: flex; 
+    align-items: center;
+   
+    gap:30px ;
+    padding: 0;
+    
+   
+    
+    width: 100%;
+    
+  
+    margin-bottom: 0;
+    padding-bottom: 0;
+    
+    
+}
+
+.small-image{
+ 
+  
+    background-color: 1px solid black;
+    height: 150px;
+    
+    
+   
+
+}
+
+.small-combined-paragraph{
+    display: grid;
+    gap: 5px;
+   
+    width: 100%; 
+   
+    
+    flex-direction: column;
+   
+
+    
+}
+
+.red-number{
+    color: hsl(5, 85%, 63%);
+    font-weight: 900;
+    font-size: large;
+}
+
+.black-paragraph{
+    cursor: pointer;
+    font-weight:900;
+    background-color: 1px solid black; 
+    
+
+}
+
+.black-paragraph:hover{
+    cursor: pointer;
+    color:hsl(5, 85%, 63%);
+    font-weight:900;
+}
+
+@media screen {
+
+    
+}
